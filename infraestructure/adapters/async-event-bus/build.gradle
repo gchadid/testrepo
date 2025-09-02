@@ -1,0 +1,9 @@
+dependencies {
+    implementation project(':domain-controller')
+    implementation project(':domain-aif')
+
+    implementation ('org.reactivecommons:async-commons-starter:1.0.0-beta1')
+    implementation('org.springframework:spring-context')
+    implementation('com.rabbitmq:amqp-client')
+    testImplementation 'org.reactivecommons.utils:object-mapper:0.1.0'
+}

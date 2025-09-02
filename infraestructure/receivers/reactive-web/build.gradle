@@ -1,0 +1,10 @@
+dependencies {
+    implementation project(':domain-controller')
+    implementation project(':domain-aif')
+
+    implementation('org.springframework.boot:spring-boot-starter-webflux')
+    implementation 'org.springdoc:springdoc-openapi-ui:1.6.12'
+    implementation 'org.reactivecommons.utils:object-mapper:0.1.0'
+    implementation 'com.domain:grupoexito-trazabilidad:2.4'
+
+}
