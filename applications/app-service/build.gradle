@@ -1,0 +1,30 @@
+apply plugin: 'org.springframework.boot'
+
+dependencies {
+    implementation 'org.springframework.boot:spring-boot-starter'
+
+    implementation project(":domain-controller")
+    implementation project(":domain-aif")
+    implementation project(":adapters-async-event-bus")
+    implementation project(":receivers-reactive-web")
+    implementation project(":receivers-subs-events")
+    implementation project(":adapters-mongodb-repository")
+    implementation project(":adapters-redis-db")
+    implementation('com.rabbitmq:amqp-client')
+    implementation 'com.domain:grupoexito-trazabilidad:2.4'
+
+    implementation('com.rabbitmq:amqp-client')
+    implementation 'org.reactivecommons:async-commons-starter:0.6.2-beta'
+
+    implementation 'org.reactivecommons.utils:object-mapper:0.1.0'
+    runtimeOnly('org.springframework.boot:spring-boot-devtools')
+
+    implementation('org.springframework.boot:spring-boot-starter-webflux')
+    implementation 'org.springframework.boot:spring-boot-starter-web'
+    implementation 'org.springframework.boot:spring-boot-starter-actuator'
+
+
+    jar {
+        enabled = false
+    }
+}

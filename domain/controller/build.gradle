@@ -1,0 +1,4 @@
+dependencies {
+    implementation project(':domain-aif')
+    implementation 'com.domain:grupoexito-trazabilidad:2.4'
+}

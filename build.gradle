@@ -1,0 +1,27 @@
+buildscript {
+    ext {
+        springBootVersion = '3.1.5'
+        springCloudVersion = '2022.0.3'
+        reactiveCommonsVersion = '1.0.0-beta1'
+        dependencyOverrides = [
+                'org.reactivecommons'   : reactiveCommonsVersion
+        ]
+    }
+    repositories {
+        mavenCentral()
+    }
+    dependencies {
+        classpath("org.springframework.boot:spring-boot-gradle-plugin:${springBootVersion}")
+        classpath("org.sonarsource.scanner.gradle:sonarqube-gradle-plugin:4.4.1.3373")
+    }
+}
+
+plugins {
+    id "jacoco"
+    id "java"
+    id "org.sonarqube" version "4.4.1.3373"
+}
+
+apply from: './main.gradle'
+
+
